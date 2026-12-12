@@ -1,4 +1,4 @@
-## Interface: 120105, 120107, 16001
+## Interface: 120107, 120200, 16001
 ## Notes: Wowhead Data dump for GatherMate2
 ## Title: GatherMate2Data
 ## Author: kagaro, Xinhuan
